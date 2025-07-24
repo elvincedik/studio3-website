@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* font-family: "Manufacturing Consent", system-ui; */
+}
+
+#marquee-div {
+  background-color: pink;
+  /* padding-top: 50px;
+    padding-bottom: 20px;
+    padding-right: 40px;
+    padding-left: 60px; */
+  /* padding: 50px 40px 70px 40px; */
+  /* padding: 50px 40px 70px; */
+  /* margin-left: 60px; */
+  padding: 10px 250px;
+}
+
+marquee {
+  /* background-color: yellow; */
+  /* width: 70%; */
+  /* margin-top: 50px; */
+  /* margin: auto; */
+  display: block;
+  font-family: "Bitcount Grid Double", system-ui;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* position: fixed;
+  width: 100%; */
+}
+
+ul {
+  display: flex;
+  list-style-type: none;
+}
+
+header a {
+  color: black;
+  text-decoration: none;
+}
+
+header li a:hover {
+  color: red;
+}
+
+header li {
+  margin-left: 40px;
+}
+
+header {
+  box-shadow: 3px 3px 5px #e2e2e2;
+  padding: 0 80px;
+  position: sticky;
+  top: 0px;
+  background-color: white;
+}
+
+@keyframes change-background {
+  0% {
+    background-color: red;
+  }
+
+  100% {
+    background-color: green;
+  }
+}
+
+#enroll-link {
+  border: 1px solid red;
+  padding: 10px 20px;
+  border-radius: 7px;
+  animation-name: change-background;
+  animation-duration: 4s;
+  /* animation-delay: 5s; */
+  animation-iteration-count: infinite;
+}
+
+#hero-section {
+  padding: 0 80px;
+  margin-top: 40px;
+}
+
+#hero-section-div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 100px;
+}
+
+#hero-image {
+  width: 100%;
+}
+
+#hero-h1 {
+  font-size: 52px;
+}
+
+#hero-p,
+#benefit-section > p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  /* font-family: "My Soul", cursive; */
+}
+
+#get-started-btn {
+  background-color: #da251c;
+  color: white;
+  text-decoration: none;
+  padding: 10px 40px;
+  border-radius: 8px;
+  /* position: relative; */
+  /* left: 50px; */
+  /* bottom: 80px; */
+  /* right: 100px; */
+  /* top: 300px; */
+  /* position: fixed; */
+}
+
+#benefit-section {
+  text-align: center;
+  margin-top: 100px;
+  padding: 0 80px;
+}
+
+#benefit-section > h1 {
+  font-size: 35px;
+  font-family: "Inter", sans-serif;
+}
+
+#benefit-section > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: left;
+}
+
+.pink-background {
+  background-color: #fbe9e8;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.icons-container {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.to-red {
+  color: red;
+  font-size: 20px;
+}
+
+.pink-background > h1 {
+  margin-bottom: 20px;
+  /* font-family: 'Brush Script MT', Cursive; */
+  /* font-family: 'Courier New', Courier, monospace; */
+  /* font-family: 'Times New Roman', Times, serif; */
+}
+
+#potential {
+  color: red;
+  position: relative;
+}
+
+@keyframes to-and-fro {
+  from {
+    right: -20px;
+  }
+
+  to {
+    right: 20px;
+  }
+}
+
+#curved-line {
+  position: absolute;
+  /* left: 0; */
+  bottom: -10px;
+  animation-name: to-and-fro;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
