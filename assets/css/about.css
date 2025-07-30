@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+nav .btn {
+  background: #e74c3c;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+#hero-section {
+  padding: 0;
+  margin-top: 40px;
+}
+
+#hero-content-div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 30px;
+  align-items: stretch;
+}
+
+#hero-content-div > div {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 340px;
+  min-width: 0;
+  height: 100%;
+}
+
+#hero-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 18px;
+}
+
+#hero-text p {
+  font-size: 1.25rem;
+  color: #444;
+}
+
+
+
+.mission {
+  background: #fce8e6;
+  padding: 60px 0;
+}
+
+.mission-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mission .text h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.mission .text p {
+  font-size: 1rem;
+  color: #444;
+}
+
+.mission-img img {
+  width: 100%;
+  border-radius: 12px;
+}
