@@ -53,10 +53,11 @@ header li {
 
 header {
   box-shadow: 3px 3px 5px #e2e2e2;
-  padding: 0 80px;
+  /* padding: 0 80px; */
   position: sticky;
   top: 0px;
   background-color: white;
+  z-index: 1000;
 }
 
 
@@ -180,4 +181,40 @@ header {
   animation-iteration-count: infinite;
   animation-direction: alternate;
   animation-timing-function: linear;
+}
+
+
+#partnership-div {
+  background-image: url(https://res.cloudinary.com/dcgghkk7q/image/upload/v1738139415/edutech/Frame_1000003595_qzq7ed.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 350px;
+}
+
+#faq {
+  max-width: 800px;
+}
+
+#help-section {
+  background-color: #fee2e2;
+  height: 250px;
+}
+
+.indicators {
+  height: 10px !important;
+  width: 10px !important;
+  border-radius: 100%;
+  border: 1px solid red !important;
+}
+
+#carousel-indicators {
+  margin-bottom: -30px;
+}
+
+#sae:hover {
+  border-bottom: 1px solid red;
+}
+
+footer .nav-link:hover {
+  color: red !important;
 }
