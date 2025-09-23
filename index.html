@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- <link rel="stylesheet" href="./assets/css/bootstrap.min.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
 
     <!-- fontawesome cdn -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -21,115 +25,548 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=My+Soul&display=swap"
         rel="stylesheet">
+
+    <!-- bootstrap icons -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
 </head>
 
 <body>
-    <div id="marquee-div">
+    <!-- <div id="marquee-div">
         <marquee behavior="" direction="">Register for cohort 1 program today
             <a href="">Register Now</a>
         </marquee>
-    </div>
+    </div> -->
 
-    <header>
-        <nav>
-            <a href="">
-                <img src="./assets/images/HR_LOGO1_4_3_nfapse.webp" alt="">
-            </a>
 
-            <ul>
-                <li>
-                    <a href="./About us.html">About Us</a>
-                </li>
-                <li>
-                    <a href="./courses.html">courses</a>
-                </li>
-                <li>
-                    <a href="./team.html">team</a>
-                </li>
-                <li>
-                    <a href="./pricing.html">Pricing</a>
-                </li>
-                <li>
-                    <a href="./fac.html">FAQs</a>
-                </li>
-            </ul>
 
-            <ul>
-                <li>
-                    <a href="">USD</a>
-                </li>
-                <li>
-                    <a href="" id="enroll-link">Get started &rarr;</a>
-                </li>
-            </ul>
+    <header class="px-md-2 px-lg-5">
+        <nav class="navbar navbar-expand-lg bg-body-white">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="./assets/images/HR_LOGO1_4_3_nfapse.webp" alt="" />
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Courses</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Resources
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">partnership</a></li>
+                                <li><a class="dropdown-item" href="#">financial aid</a></li>
+                                <li><a class="dropdown-item" href="#">teams</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="">pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="">FAQs</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <select name="" id="" class="border border-0 me-4">
+                            <option value="">USD</option>
+                            <option value="">EUR</option>
+                            <option value="">GBP</option>
+                            <option value="">NGN</option>
+                        </select>
+                        <button class="btn btn-outline-danger" type="submit">Enroll Now &rarr;</button>
+                    </form>
+                </div>
+            </div>
+
         </nav>
     </header>
 
-    <section id="hero-section">
-        <div id="hero-section-div">
-            <div>
-                <h1 id="hero-h1">
-                    Unlock your 
-                    <span id="potential">
-                        Potential 
-                        <img src="./assets/images/curved line.png" alt="" id="curved-line">
-                    </span>
-                    with our Innovative Learning Platform
-                </h1>
-                <p id="hero-p">
-                    Designed to empower students and educators. Join us on a journey of growth!
-                </p>
-                <a href="" id="get-started-btn">Get started &rarr;</a>
-            </div>
+    <section class="mt-5 pt-5 px-md-2 px-lg-5">
+        <div class="container-fluid">
 
-            <div>
-                <img src="./assets/images/Group_22_cfpwfk (2).webp" alt="" id="hero-image">
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row gy-5">
+                            <div class="col-lg-6">
+                                <div>
+                                    <h1 id="hero-h1">
+                                        Unlock your
+                                        <span id="potential">
+                                            Potential
+                                            <img src="./assets/images/curved line.png" alt="" id="curved-line">
+                                        </span>
+                                        with our Innovative Learning Platform
+                                    </h1>
+                                    <p id="hero-p">
+                                        Designed to empower students and educators. Join us on a journey of growth!
+                                    </p>
+                                    <a href="" id="get-started-btn">Get started &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div>
+                                    <img src="./assets/images/Group_22_cfpwfk (2).webp" alt="" id="hero-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row gy-5">
+                            <div class="col-lg-6">
+                                <div>
+                                    <h1 id="hero-h1">
+                                        Learn. Grow. Succeed.
+                                    </h1>
+                                    <p id="hero-p">
+                                        Start your journey to success with our expert-led courses designed to unlock
+                                        your full potential. Start learning today and achieve your dreams, gain
+                                        in-demand skills, and unlock your potential!
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div>
+                                    <img src="./assets/images/Course_bw3syl.webp" alt="" id="hero-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row gy-5">
+                            <div class="col-lg-6">
+                                <div>
+                                    <h1 id="hero-h1">
+                                        <span id="potential">
+                                            Affordable
+                                        </span>
+                                        plans for your educational journey ahead!
+                                    </h1>
+                                    <p id="hero-p">
+                                        Empowering learners and teachers alike. Discover the path to success with us!
+                                    </p>
+                                    <a href="" id="get-started-btn">See Price &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div>
+                                    <img src="./assets/images/Image_3_oqbli6.webp" alt="" id="hero-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-
     </section>
 
-    <section id="benefit-section">
+    <section class="mt-5 pt-5 px-md-2 px-lg-5 text-center">
         <h1>Benefits</h1>
         <p>Some of the benefits of learning with us.</p>
-        <div>
-            <div class="pink-background">
-                <div class="icons-container">
-                    <i class="fa-solid fa-graduation-cap to-red"></i>
-                </div>
-                <h1>Affordable and Accessible Education</h1>
-                <p>
-                    Access high-quality courses at a low cost, removing financial barriers to valuable learning. Our
-                    platform offers a variety of subjects and skills to empower your educational journey without heavy
-                    expenses.
-                </p>
-            </div>
-            <div class="pink-background">
-                <div class="icons-container">
-                    <i class="fa-solid fa-graduation-cap to-red"></i>
-                </div>
-                <h1>Affordable and Accessible Education</h1>
-                <p>
-                    Access high-quality courses at a low cost, removing financial barriers to valuable learning. Our
-                    platform offers a variety of subjects and skills to empower your educational journey without heavy
-                    expenses.
-                </p>
-            </div>
-            <div class="pink-background">
-                <div class="icons-container">
-                    <i class="fa-solid fa-graduation-cap to-red"></i>
-                </div>
-                <h1>Affordable and Accessible Education</h1>
-                <p>
-                    Access high-quality courses at a low cost, removing financial barriers to valuable learning. Our
-                    platform offers a variety of subjects and skills to empower your educational journey without heavy
-                    expenses.
-                </p>
+
+        <div class="container-fluid">
+            <div class="row g-4" id="beneficial-row">
+                
+                
+                
             </div>
         </div>
     </section>
 
+    <section class="text-center mt-5 pt-5 px-md-2 px-lg-5">
+        <h1>Available Courses</h1>
+        <p>
+            Hello! Ready to advance? Join our cohort-based training programs now!
+        </p>
 
+        <div class="container-fluid">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <img src="./assets/images/Software_Engineering_nae6bb.webp" class="card-img-top" alt="...">
+                        <div class="card-body text-start">
+                            <h5 class="card-title">Software Engineering</h5>
+                            <p class="card-text">
+                                Master frameworks and technologies including front-end and back-end development to build
+                                responsive and dynamic applications.
+                            </p>
+                            <a href="#" class="btn text-danger p-0">
+                                learn more &gt;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <img src="./assets/images/Data_Analytics_htbvzn.webp" class="card-img-top" alt="...">
+                        <div class="card-body text-start">
+                            <h5 class="card-title">Data Analytics</h5>
+                            <p class="card-text">
+                                Explore data analytics, perform end to end data analysis and visualization to solve
+                                complex problems with data-driven insights.
+                            </p>
+                            <a href="#" class="btn text-danger p-0">
+                                learn more &gt;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <img src="./assets/images/product_bgprz3.webp" class="card-img-top" alt="...">
+                        <div class="card-body text-start">
+                            <h5 class="card-title">Product Management</h5>
+                            <p class="card-text">
+                                Get hands-on experience with product tools, and develop skills to lead cross-functional
+                                teams navigate the entire product lifecycle.
+                            </p>
+                            <a href="#" class="btn text-danger p-0">
+                                learn more &gt;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <img src="./assets/images/UIux-min_qmqsro.webp" class="card-img-top" alt="...">
+                        <div class="card-body text-start">
+                            <h5 class="card-title">UI/UX design</h5>
+                            <p class="card-text">
+                                Master the art of intuitive design with hands-on projects in wireframing, prototyping,
+                                and user research.
+                            </p>
+                            <a href="#" class="btn text-danger p-0">
+                                learn more &gt;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="mt-5 py-5 px-md-2 px-lg-5" style="background-color: #fbe9e8;">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-3">
+                    <h3 class="text-center">Where our Partners work</h3>
+                </div>
+                <div class="col-md-9">
+                    <marquee behavior="" direction="">
+                        <img src="./assets/images/Outlier_lf27ro.webp" alt="" class="me-5" style="width: 100px;">
+                        <img src="./assets/images/facegym_snerqq.webp" alt="" class="me-5" style="width: 100px;">
+                        <img src="./assets/images/bp_logo_hmearl.webp" alt="" class="me-5" style="width: 100px;">
+                        <img src="./assets/images/hydrogen_jlynpa.webp" alt="" class="me-5" style="width: 100px;">
+                        <img src="./assets/images/studio_Logo_1_1_wwm9wk.webp" alt="" class="me-5"
+                            style="width: 100px;">
+                        <img src="./assets/images/studio_Logo_1_1_wwm9wk.webp" alt="" class="me-5"
+                            style="width: 100px;">
+                        <img src="./assets/images/tomorrow_logo_yk0zzx.webp" alt="" class="me-5" style="width: 100px;">
+                    </marquee>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonial-section" class="mt-5 py-5 px-md-2 px-lg-5">
+        <h1 class="text-center">testimonial</h1>
+        <div class="container-fluid d-none d-md-block">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card p-3">
+                        <p>
+                            The masterclass has been perfect in everyway, it was tailored especially for beginners. The
+                            tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                        </p>
+                        <div class="d-flex">
+                            <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                            </div>
+                            <div>
+                                <h6 class="my-0">Wahab Mubarak</h6>
+                                <p>Data Analytics Track</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card p-3">
+                        <p>
+                            The masterclass has been perfect in everyway, it was tailored especially for beginners. The
+                            tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                        </p>
+                        <div class="d-flex">
+                            <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                            </div>
+                            <div>
+                                <h6 class="my-0">Wahab Mubarak</h6>
+                                <p>Data Analytics Track</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card p-3">
+                        <p>
+                            The masterclass has been perfect in everyway, it was tailored especially for beginners. The
+                            tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                        </p>
+                        <div class="d-flex">
+                            <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                            </div>
+                            <div>
+                                <h6 class="my-0">Wahab Mubarak</h6>
+                                <p>Data Analytics Track</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid d-md-none">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators" id="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active bg-danger indicators" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2" class="bg-danger indicators"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3" class="bg-danger indicators"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="card p-3">
+                            <p>
+                                The masterclass has been perfect in everyway, it was tailored especially for beginners.
+                                The
+                                tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                            </p>
+                            <div class="d-flex">
+                                <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                    <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                                </div>
+                                <div>
+                                    <h6 class="my-0">Wahab Mubarak</h6>
+                                    <p>Data Analytics Track</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="card p-3">
+                            <p>
+                                The masterclass has been perfect in everyway, it was tailored especially for beginners.
+                                The
+                                tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                            </p>
+                            <div class="d-flex">
+                                <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                    <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                                </div>
+                                <div>
+                                    <h6 class="my-0">Wahab Mubarak</h6>
+                                    <p>Data Analytics Track</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="card p-3">
+                            <p>
+                                The masterclass has been perfect in everyway, it was tailored especially for beginners.
+                                The
+                                tutors are well seasoned vessels of wisdom, now I can confidently say I HAVE WINGS!
+                            </p>
+                            <div class="d-flex">
+                                <div class="border rounded-circle me-3" style="width: 50px; height:50px">
+                                    <img src="./assets/images/Avatar_niocdx.webp" alt="" class="w-100">
+                                </div>
+                                <div>
+                                    <h6 class="my-0">Wahab Mubarak</h6>
+                                    <p>Data Analytics Track</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="partnership-section" class="mt-5 py-5 px-md-2 px-lg-5">
+        <div id="partnership-div" class="rounded d-flex justify-content-center align-items-center">
+            <div class="text-center">
+                <h1 class="text-white">Join us in Raising the Next <br> Generation Tech Talents</h1>
+                <button class="btn btn-light mt-4" type="submit">Pertner With Us &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq-section" class="mt-5 py-5 px-md-2 px-lg-5">
+        <h1 class="text-center mb-5">Frequently Asked Questions</h1>
+        <div class="accordion mx-auto border-0" id="faq">
+            <div class="accordion-item border-0 border-bottom">
+                <h2 class="accordion-header">
+                    <button class="accordion-button h3 fs-4" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        What is Studio3Launchpad?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Studio3Launchpad is a tech training platform dedicated to equipping young individuals (ages
+                        15-35) with in-demand tech skills through immersive, hands-on learning experiences. Our online
+                        courses, workshops, and mentorship programs are designed to bridge the gap between learning and
+                        real-world tech careers.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item border-0 border-bottom">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed h3 fs-4" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Who can apply to Studio3Launchpad programs?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Anyone between the ages of 15-35 who wants to build a tech career can apply. Whether you're a
+                        beginner or have prior experience, our courses are structured to help you develop job-ready tech
+                        skills and secure opportunities in the tech industry.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item border-0 border-bottom">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed h3 fs-4" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        What makes Studio3Launchpad different from other tech training programs?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        At Studio3Launchpad, we focus on: - Project-based learning for real-world experience. -
+                        Beginner-friendly & advanced courses covering UI/UX, cybersecurity, product management, and
+                        software development. - Industry-expert tutors guiding you through the process. - Internship &
+                        job placement opportunities for top-performing learners. - A growing tech community offering
+                        mentorship, networking, and workshops.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="help-section" class="d-flex justify-content-center align-items-center">
+        <div>
+            <h1>Still need our help?</h1>
+            <div class="d-flex align-items-center">
+                <button class="btn btn-outline-danger mt-4" type="submit">Write Us On Whatsapp</button>
+                <a href="" class="btn rounded-0 p-0 ms-3 mt-4 text-danger" id="sae">Send an email</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="footer-section" class="mt-5 py-1 px-md-2 px-lg-5">
+        <div class="container-fluid">
+            <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-bottom border-black">
+                <div class="col mb-3">
+                    <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
+                        aria-label="Bootstrap">
+                        <img src="./assets/images/HR_LOGO1_4_3_nfapse.webp" alt="" style="width: 100px;">
+                    </a>
+                    <p class="text-body-secondary">
+                        Empowering learners with quality, accessible, and engaging educational resources.
+                    </p>
+                    <div>
+                        <a href="" class="border border-black p-2  rounded-4 text-black me-2" style="font-size: 10px;">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                        <a href="" class="border border-black p-2  rounded-4 text-black me-2" style="font-size: 10px;">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="" class="border border-black p-2  rounded-4 text-black me-2" style="font-size: 10px;">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="" class="border border-black p-2  rounded-4 text-black me-2" style="font-size: 10px;">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="" class="border border-black p-2  rounded-4 text-black me-2" style="font-size: 10px;">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col mb-3">
+                    <h5>Company</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About Us</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Team</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col mb-3">
+                    <h5>Courses</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Software
+                                Enginering</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Data
+                                Analytics</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">UI/UX</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Product
+                                Management</a></li>
+                    </ul>
+                </div>
+                <div class="col mb-3">
+                    <h5>Resources</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Financial Aid</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Partnership</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Join Us as
+                                Tutors</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col mb-3">
+                    <h5>FAQ's</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Courses</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Get Started</a>
+                        </li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Technical
+                                support</a></li>
+                    </ul>
+                </div>
+            </footer>
+            <p class="text-center">© 2025 Studio3LaunchPad. All rights reserved.</p>
+        </div>
+    </section>
+
+    <!-- <script src="./assets/js/bootstrap.bundle.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <script src="./assets/js/app.js"></script>
 </body>
 
 </html>
